@@ -28,7 +28,7 @@ Simulation SEIRS · Julia
 
 :::: columns
 ::: {.column width="40%"}
-![Interface numérotée](images_presentation/page_numerotee.png){width=100%}
+![Interface numérotée](rapport/images_presentation/page_numerotee.png){width=100%}
 :::
 ::: column
 | N° | Zone | À quoi elle sert |
@@ -51,7 +51,7 @@ Simulation SEIRS · Julia
 @md"""
 ## 2 · Les quatre états de santé et leur code couleur
 
-![Cycle SEIRS](images_presentation/schema_seirs.png){width=100%}
+![Cycle SEIRS](rapport/images_presentation/schema_seirs.png){width=100%}
 
 Les **mêmes couleurs** sont utilisées dans les cartes, sur la grille et dans les courbes.
 """
@@ -64,7 +64,7 @@ Les **mêmes couleurs** sont utilisées dans les cartes, sur la grille et dans l
 
 :::: columns
 ::: {.column width="26%"}
-![Population](images_presentation/params_pop.png){width=100%}
+![Population](rapport/images_presentation/params_pop.png){width=100%}
 :::
 ::: column
 | Curseur | Paramètre | Signification |
@@ -86,7 +86,7 @@ Ces deux valeurs fixent la **situation de départ**, avant le premier pas.
 
 :::: columns
 ::: {.column width="23%"}
-![Virus](images_presentation/params_virus.png){width=100%}
+![Virus](rapport/images_presentation/params_virus.png){width=100%}
 :::
 ::: column
 | Curseur | Paramètre | Question à laquelle il répond |
@@ -109,7 +109,7 @@ Ces deux valeurs fixent la **situation de départ**, avant le premier pas.
 
 :::: columns
 ::: {.column width="27%"}
-![Protection](images_presentation/params_protection.png){width=100%}
+![Protection](rapport/images_presentation/params_protection.png){width=100%}
 :::
 ::: column
 | Réglage | Effet dans le modèle |
@@ -139,7 +139,7 @@ struct ProtectedTransmission <: TransmissionStrategy end
 
 :::: columns
 ::: {.column width="28%"}
-![Rythme](images_presentation/params_rythme.png){width=100%}
+![Rythme](rapport/images_presentation/params_rythme.png){width=100%}
 :::
 ::: column
 | Curseur | Effet |
@@ -160,7 +160,7 @@ struct ProtectedTransmission <: TransmissionStrategy end
 
 :::: columns
 ::: {.column width="28%"}
-![Boutons](images_presentation/boutons.png){width=100%}
+![Boutons](rapport/images_presentation/boutons.png){width=100%}
 :::
 ::: column
 | Bouton | Action |
@@ -177,7 +177,7 @@ Les réglages sont pris en compte au moment du clic sur **LANCER**.
 @md"""
 ## 4.2 · Du clic à l'écran
 
-![Du clic à l'affichage](images_presentation/schema_clic.png){width=100%}
+![Du clic à l'affichage](rapport/images_presentation/schema_clic.png){width=100%}
 
 Les étapes 4 et 5 sont **répétées** jusqu'à la durée choisie.
 
@@ -196,9 +196,9 @@ end
 ## 5 · Lectures des résultats 
 ## 5.1 · État et progression
 
-![Ligne d'état](images_presentation/etat.png){width=85%}
+![Ligne d'état](rapport/images_presentation/etat.png){width=85%}
 
-![Barre de progression](images_presentation/progression.png){width=85%}
+![Barre de progression](rapport/images_presentation/progression.png){width=85%}
 
 | Élément | Ce qu'il indique |
 |---|---|
@@ -212,7 +212,7 @@ end
 @md"""
 ## 5.2 · Les compteurs
 
-![Compteurs](images_presentation/compteurs.png){width=100%}
+![Compteurs](rapport/images_presentation/compteurs.png){width=100%}
 
 La fonction `count_health_status` parcourt les agents et les classe par état.
 
@@ -229,7 +229,7 @@ La fonction `count_health_status` parcourt les agents et les classe par état.
 @md"""
 ## 5.3 · Décès et immunité
 
-![Décès et immunisés](images_presentation/indicateurs.png){width=60%}
+![Décès et immunisés](rapport/images_presentation/indicateurs.png){width=60%}
 
 | Carte | Ce qu'elle mesure |
 |---|---|
@@ -245,7 +245,7 @@ Un agent guéri n'est immunisé **que temporairement** : après la durée d'immu
 
 :::: columns
 ::: {.column width="46%"}
-![Grille](images_presentation/grille.png){width=92%}
+![Grille](rapport/images_presentation/grille.png){width=92%}
 :::
 ::: column
 **Un point = une personne.** Sa couleur = son état.
@@ -267,7 +267,7 @@ Un agent guéri n'est immunisé **que temporairement** : après la durée d'immu
 
 :::: columns
 ::: {.column width="40%"}
-![Journal](images_presentation/journal.png){width=100%}
+![Journal](rapport/images_presentation/journal.png){width=100%}
 :::
 ::: column
 Le journal est un **fil d'événements datés** : il raconte la simulation avec des phrases.
@@ -286,7 +286,7 @@ Le journal est un **fil d'événements datés** : il raconte la simulation avec 
 @md"""
 ## 5.6 ·Les courbes
 
-![Courbes](images_presentation/courbes.png){width=80%}
+![Courbes](rapport/images_presentation/courbes.png){width=80%}
 
 - **Axe horizontal** : le temps (jours) · **axe vertical** : le nombre de personnes
 - **Une courbe par état**, avec les mêmes couleurs que la grille
